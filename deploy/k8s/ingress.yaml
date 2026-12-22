@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: agent-relay
+  namespace: agent-relay
+  annotations:
+    # Adjust to match your aks-dev internal ingress controller (e.g., nginx-internal / app-routing)
+    kubernetes.io/ingress.class: nginx-internal
+spec:
+  tls:
+    - hosts:
+        - agent-relay.dev.internal.company.com
+      secretName: agent-relay-tls
+  rules:
+    - host: agent-relay.dev.internal.company.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: agent-relay
+                port:
+                  name: http

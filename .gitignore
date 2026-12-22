@@ -1,0 +1,11 @@
+# Local secrets and configs
+deploy/k8s/secret.yaml
+peers.local.json
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Compiled binaries
+/agent-relay
