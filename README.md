@@ -23,7 +23,10 @@ go test -v -race ./...
 PEERS_CONFIG_PATH=./peers.local.json DB_PATH=/tmp/relay.db go run ./cmd/agent-relay
 ```
 
-## 배포 및 클라이언트 연결
+## 문서 & 배포
+- 설계 결정 기록 (ADR): `docs/design-decisions.md`
+- 구현 계획서: `docs/implementation-plan.md`
+- 구현 & 검증 Walkthrough: `docs/walkthrough.md`
 - `aks-dev` 1차 배포 런북 (`kubectl apply` + `port-forward`): `docs/deploy-aks-dev.md`
 - `aks-dev` 매니페스트: `deploy/k8s/`
 - Antigravity / Claude Code 연결 가이드: `docs/client-setup.md`
