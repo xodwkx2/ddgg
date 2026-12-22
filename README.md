@@ -24,5 +24,6 @@ PEERS_CONFIG_PATH=./peers.local.json DB_PATH=/tmp/relay.db go run ./cmd/agent-re
 ```
 
 ## 배포 및 클라이언트 연결
+- `aks-dev` 1차 배포 런북 (`kubectl apply` + `port-forward`): `docs/deploy-aks-dev.md`
 - `aks-dev` 매니페스트: `deploy/k8s/`
 - Antigravity / Claude Code 연결 가이드: `docs/client-setup.md`
